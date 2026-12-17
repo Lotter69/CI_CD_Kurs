@@ -204,7 +204,7 @@ jobs:
       
       - name: Bereitstellung überprüfen
         run: |
-          echo "✓ Configuration deployed to production network"
+          echo "Configuration deployed to production network"
           echo "  Router1: 192.168.178.203"
           echo "  Router2: 192.168.178.204"
         shell: bash

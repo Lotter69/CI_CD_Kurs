@@ -236,9 +236,9 @@ fatal: [router2]: FAILED! => {"msg": "Unexpected failure during module execution
 
 | Router-Typ | Empfohlenes Modul | Grund |
 |------------|-------------------|-------|
-| **IOL-XE** (dieses Lab) | `ios_config` | ✅ Stabile Kompatibilität |
-| **CSR1000v** | `ios_acls` | ✅ Strukturierte Daten möglich |
-| **Physische Catalyst 9000** | `ios_acls` | ✅ Optimiert für IOS-XE |
+| **IOL-XE** (dieses Lab) | `ios_config` | Stabile Kompatibilität |
+| **CSR1000v** | `ios_acls` | Strukturierte Daten möglich |
+| **Physische Catalyst 9000** | `ios_acls` | Optimiert für IOS-XE |
 
 > **Für Produktivumgebungen:** Wenn Sie später auf CSR1000v oder physische Hardware umsteigen, können Sie zu strukturierten Modulen wechseln. Für dieses Lab mit IOL-Routern ist `ios_config` die zuverlässigste Wahl!
 

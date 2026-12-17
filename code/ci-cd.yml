@@ -150,7 +150,7 @@ jobs:
       
       - name: Bereitstellung überprüfen
         run: |
-          echo "✓ Configuration deployed to production network"
+          echo "Configuration deployed to production network"
           echo "  Router1: xxx.xxx.xxx.xxx" #ersetzen
           echo "  Router2: xxx.xxx.xxx.xxx" #ersetzen
         shell: bash
